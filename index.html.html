@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leomord</title>
+
+<style>
+body{
+    margin:0;
+    min-height:100vh;
+    background:
+      linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url("bg.gif");
+    background-size:cover;
+    background-position:center;
+    font-family: Arial, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+.box{
+    background:rgba(0,0,0,0.55);
+    padding:35px 25px;
+    border-radius:16px;
+    width:300px;
+    text-align:center;
+    backdrop-filter: blur(6px);
+}
+
+h1{
+    margin-bottom:8px;
+}
+
+p{
+    color:#ccc;
+    font-size:14px;
+    margin-bottom:25px;
+}
+
+.link{
+    display:block;
+    padding:14px;
+    margin:10px 0;
+    text-decoration:none;
+    color:white;
+    border-radius:10px;
+    font-size:15px;
+    transition:0.3s;
+}
+
+.discord{background:#5865F2;}
+.youtube{background:#FF0000;}
+.instagram{background:#E1306C;}
+.music{background:#22c55e;}
+
+.link:hover{
+    transform:scale(1.05);
+    opacity:0.9;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <h1>LEOMORD 🔥</h1>
+    <p>Gaming • Community • Content</p>
+
+    <a class="link discord" href="https://discord.gg/uvVEw92Phj" target="_blank">
+        Join Discord
+    </a>
+
+    <a class="link youtube" href="https://youtube.com/@darkachaayan?si=qOQmL8KwR-uovWtq" target="_blank">
+        YouTube Channel
+    </a>
+
+    <a class="link instagram" href="https://www.instagram.com/mhd__sabeeh__x/" target="_blank">
+        Instagram
+    </a>
+
+    <a class="link music" onclick="toggleMusic()">
+        ▶ Play Music
+    </a>
+</div>
+
+<audio id="bgMusic" loop>
+    <source src="/audio/🎤 LEOMORD – FULL ENGLISH RAP (STRAIGHT .mp3" type="audio/mpeg">
+</audio>
+
+<script>
+let playing = false;
+function toggleMusic(){
+    const music = document.getElementById("bgMusic");
+    if(!playing){
+        music.play();
+        playing = true;
+    }else{
+        music.pause();
+        playing = false;
+    }
+}
+</script>
+
+</body>
+</html>
